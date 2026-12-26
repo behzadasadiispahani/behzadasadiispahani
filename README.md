@@ -37,6 +37,27 @@
 
 ---
 
+* **[X-Y Electromechanical Optical Image Scanner]([https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner))** — Electromechanical X-Y Stage **(CD-ROM Linear Actuators)** - Embedded Controller & Bare-Metal Firmware **(PIC18F452 / mikroC)** - Desktop Image Reconstruction Suite **(Java)**
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="(https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG)" alt="Scanner Assembly" width="100%"/>
+      <br />
+      <sub><b>Custom STM32H743 Carrier Board</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Controller_Board.JPG" alt="Controller Board" width="100%"/>
+      <br />
+      <sub><b>C# WPF Telemetry & Testing Suite</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 📫 Connect With Me
 * **Email:** BehzadAsadiIspahani [at] Gmail.com
 * **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
