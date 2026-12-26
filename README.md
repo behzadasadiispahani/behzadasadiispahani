@@ -44,7 +44,7 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="(https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG)" alt="Scanner Assembly" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG" alt="Scanner Assembly" width="100%"/>
       <br />
       <sub><b>Custom STM32H743 Carrier Board</b></sub>
     </td>
