@@ -21,6 +21,6 @@
 ---
 
 ### 📫 Connect With Me
-
+* **Email:** [Behzad Asadi Isfahani](BehzadAsadiIspahani@Gmail.com)
 * **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
 * **Location:** Sweden
