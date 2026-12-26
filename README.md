@@ -40,4 +40,5 @@
 ### 📫 Connect With Me
 * **Email:** BehzadAsadiIspahani [at] Gmail.com
 * **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
-* **Location:** Sweden
+* **Location:** Isfahan  (Open to Relocation to Sweden / EU)
+* **Work Authorization:** Visa Sponsorship Required
