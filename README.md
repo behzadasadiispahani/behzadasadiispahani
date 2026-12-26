@@ -37,7 +37,7 @@
 
 ---
 
-* **[X-Y Electromechanical Optical Image Scanner]([https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner))** — Electromechanical X-Y Stage **(CD-ROM Linear Actuators)** - Embedded Controller & Bare-Metal Firmware **(PIC18F452 / mikroC)** - Desktop Image Reconstruction Suite **(Java)**
+* **[X-Y Electromechanical Optical Image Scanner](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner)** — Electromechanical X-Y Stage **(CD-ROM Linear Actuators)** - Embedded Controller & Bare-Metal Firmware **(PIC18F452 / mikroC)** - Desktop Image Reconstruction Suite **(Java)**
 
 ---
 
