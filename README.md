@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi there, I'm Behzad Asadi Isfahani 👋
 
-<!--
-**behzadasadiispahani/behzadasadiispahani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded Systems Engineer** specializing in **Hardware/PCB Design**, **Bare-Metal & RTOS Firmware**, and **Industrial Control Systems**. Focused on taking hardware products from schematic capture and multi-layer PCB layout to deterministic firmware and companion diagnostic software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Engineering Competencies
+
+* **Microcontrollers & DSPs:** STMicroelectronics (`STM32H7`, `STM32F4/F1`), Texas Instruments (`TMS320` C2000/DSP), Microchip (`PIC`)
+* **Firmware & Toolchains:** Embedded C/C++, STM32CubeMX / HAL / LL, Keil MDK, IAR Embedded Workbench, TI Code Composer Studio (CCS), MPLAB X
+* **Hardware & PCB Design:** Altium Designer, Multi-rail Power Management (Buck/Boost, Isolated DC-DC), High-Side Current Sensing, Analog Signal Conditioning, EMI/EMC Filtering
+* **Industrial Interfaces & Protocols:** RS232, RS485/RS422, CAN, SPI, I2C, UART (DMA-driven telemetry)
+* **Companion Software:** C# (.NET / WPF) for real-time telemetry & hardware testing, Android application development
+
+---
+
+### 📌 Featured Project
+
+* **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com)** — Custom **STM32H743** carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
+
+---
+
+### 📫 Connect With Me
+
+* **LinkedIn:** [linkedin.com](https://linkedin.com)
+* **Location:** Sweden
