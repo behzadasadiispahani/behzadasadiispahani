@@ -22,5 +22,5 @@
 
 ### 📫 Connect With Me
 
-* **LinkedIn:** [BehzadIsfahani](https://www.linkedin.com/in/behzadisfahani)
+* **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
 * **Location:** Sweden
