@@ -38,6 +38,6 @@
 ---
 
 ### 📫 Connect With Me
-* **Email:** BehzadAsadiIspahani[at]Gmail.com
+* **Email:** BehzadAsadiIspahani [at] Gmail.com
 * **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
 * **Location:** Sweden
