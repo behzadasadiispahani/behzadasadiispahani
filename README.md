@@ -16,7 +16,7 @@
 
 ### 📌 Featured Project
 
-* **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com)** — Custom **STM32H743** carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
+* **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller)** — Custom **STM32H743** carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
 
 ---
 
