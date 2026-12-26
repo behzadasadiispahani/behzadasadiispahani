@@ -20,6 +20,23 @@
 
 ---
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Hardware/Front.png" alt="Custom STM32H743 PCB" width="100%"/>
+      <br />
+      <sub><b>Custom STM32H743 Carrier Board</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller/blob/main/Console/UI%20Servo%20Adj.png" alt="Servo Adjuster WPF UI" width="100%"/>
+      <br />
+      <sub><b>C# WPF Telemetry & Testing Suite</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 📫 Connect With Me
 * **Email:** BehzadAsadiIspahani@Gmail.com
 * **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
