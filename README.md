@@ -46,12 +46,12 @@
     <td align="center" width="50%">
       <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG" alt="Scanner Assembly" width="100%"/>
       <br />
-      <sub><b>Custom STM32H743 Carrier Board</b></sub>
+      <sub><b>**X-Y Electromechanical Scanner Assembly (CD-ROM Stage & TCS230)**</b></sub>
     </td>
     <td align="center" width="50%">
       <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Controller_Board.JPG" alt="Controller Board" width="100%"/>
       <br />
-      <sub><b>C# WPF Telemetry & Testing Suite</b></sub>
+      <sub><b>**PIC18F452 Controller PCB & USB-to-TTL Interface**</b></sub>
     </td>
   </tr>
 </table>
