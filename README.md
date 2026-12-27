@@ -89,7 +89,7 @@
       <sub><b>Integrated Dual-Inverter 12-MOSFET BLDC Controller PCB</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png" alt="" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/rig_motor_mounted.JPG" alt="" width="100%"/>
       <br />
       <sub><b>350W BLDC Hub Motor Mounted on Machined PTFE Test Rig</b></sub>
     </td>
