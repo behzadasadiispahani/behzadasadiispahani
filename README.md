@@ -77,6 +77,27 @@
 
 ---
 
+* **[Two-Wheeled Self-Balancing BLDC Hub Motor Platform (dsPIC30F4011)](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F)** — 
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+        https://github.com/user-attachments/assets/468b2279-70ae-4a22-be36-d855c4942c45
+      <br />
+      <sub><b>Oscilloscope & Power-Stage Test (27.4V DC)</b></sub>
+    </td>
+    <td align="center" width="50%">
+      https://github.com/user-attachments/assets/d8bde821-435c-46b4-a5d8-048e0d8b55d0
+      <br />
+      <sub><b>Roller Dynamometer Simulation Rig (26.8V DC)</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 📫 Connect With Me
 * **Email:** BehzadAsadiIspahani [at] Gmail.com
 * **LinkedIn:** [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani)
