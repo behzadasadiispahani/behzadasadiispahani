@@ -56,6 +56,25 @@
   </tr>
 </table>
 
+* **[Industrial Voltage Monitoring & GPS Telemetry System (dsPIC30F, SIM808 & C#)](https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry)** —--
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Software/UI.jpg" alt="UI" width="100%"/>
+      <br />
+      <sub><b>UI</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Hardware/Industrial_Enclosure.jpg" alt="Boxing" width="100%"/>
+      <br />
+      <sub><b>Package</b></sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### 📫 Connect With Me
