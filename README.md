@@ -58,12 +58,23 @@
  
 * **[Industrial Voltage Monitoring & GPS Telemetry System (dsPIC30F, SIM808 & C#)](https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry)** — Custom **dsPIC30F4011** board featuring 4-channel transformer-isolated analog inputs, a bare-metal **Ethernet/UDP/DHCP** stack (**ENC424J600**), **SIM808** GNSS/GSM telemetry, and a **C# WinForms** real-time waveform visualizer.
 
-  ![Custom dsPIC30F4011 PCB](https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Hardware/Top%201.png)
-  <sub>**Custom dsPIC30F4011 & ENC424J600 Ethernet PCB**</sub>
+---
 
-  ![C# Telemetry & Waveform UI](https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Software/UI.jpg)
-  <sub>**C# WinForms UDP Telemetry & Waveform Visualizer**</sub>
-  
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Hardware/Top%201.png" alt="Custom dsPIC30F4011 PCB" width="100%"/>
+      <br />
+      <sub><b>Custom dsPIC30F4011 & ENC424J600 Ethernet PCB</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Software/UI.jpg" alt="C# Telemetry & Waveform UI" width="100%"/>
+      <br />
+      <sub><b>C# WinForms UDP Telemetry & Waveform Visualizer</b></sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ### 📫 Connect With Me
