@@ -81,14 +81,21 @@
 
 ---
 
-      https://github.com/user-attachments/assets/468b2279-70ae-4a22-be36-d855c4942c45
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png" alt="" width="100%"/>
+      <br />
+      <sub><b>Integrated Dual-Inverter 12-MOSFET BLDC Controller PCB</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png" alt="" width="100%"/>
+      <br />
+      <sub><b>350W BLDC Hub Motor Mounted on Machined PTFE Test Rig</b></sub>
+    </td>
+  </tr>
+</table>
 
-      Oscilloscope & Power-Stage Test (27.4V DC)
-   
-      https://github.com/user-attachments/assets/d8bde821-435c-46b4-a5d8-048e0d8b55d0
-      
-      Roller Dynamometer Simulation Rig (26.8V DC)
-      
 ---
 
 ### 📫 Connect With Me
