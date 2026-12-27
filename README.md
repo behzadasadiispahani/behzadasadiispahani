@@ -81,21 +81,14 @@
 
 ---
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-        https://github.com/user-attachments/assets/468b2279-70ae-4a22-be36-d855c4942c45
-      <br />
-      <sub><b>Oscilloscope & Power-Stage Test (27.4V DC)</b></sub>
-    </td>
-    <td align="center" width="50%">
-      https://github.com/user-attachments/assets/d8bde821-435c-46b4-a5d8-048e0d8b55d0
-      <br />
-      <sub><b>Roller Dynamometer Simulation Rig (26.8V DC)</b></sub>
-    </td>
-  </tr>
-</table>
+      https://github.com/user-attachments/assets/468b2279-70ae-4a22-be36-d855c4942c45
 
+      **Oscilloscope & Power-Stage Test (27.4V DC)**
+   
+      https://github.com/user-attachments/assets/d8bde821-435c-46b4-a5d8-048e0d8b55d0
+      
+      **Roller Dynamometer Simulation Rig (26.8V DC)**
+      
 ---
 
 ### 📫 Connect With Me
