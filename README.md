@@ -77,7 +77,7 @@
 
 ---
 
-* **[Two-Wheeled Self-Balancing BLDC Hub Motor Platform (dsPIC30F4011)](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F)** — 
+* **[Two-Wheeled Self-Balancing BLDC Hub Motor Platform (dsPIC30F4011)](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F)** —  R&D electric mobility platform spanning a distributed 3-board prototype (ADXL203 accelerometer, dual-UART 0xDA protocol) on a machined PTFE testbed and a consolidated 12-MOSFET dual-inverter PCB (IRFP3710, TLP-250 gate isolation, ACS712-30A current sensing), running bare-metal 10 kHz MCPWM and Hall-sensored/sensorless BLDC firmware.
 
 ---
 
