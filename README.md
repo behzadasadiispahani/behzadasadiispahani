@@ -37,24 +37,26 @@
 
 ---
 
-* **[X-Y Electromechanical Optical Image Scanner](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner)** — Electromechanical X-Y Stage **(CD-ROM Linear Actuators)** - Embedded Controller & Bare-Metal Firmware **(PIC18F452 / mikroC)** - Desktop Image Reconstruction Suite **(Java)**
+* **[Two-Wheeled Self-Balancing BLDC Hub Motor Platform (dsPIC30F4011)](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F)** —  R&D electric mobility platform spanning a distributed 3-board prototype (ADXL203 accelerometer, dual-UART 0xDA protocol) on a machined PTFE testbed and a consolidated 12-MOSFET dual-inverter PCB (IRFP3710, TLP-250 gate isolation, ACS712-30A current sensing), running bare-metal 10 kHz MCPWM and Hall-sensored/sensorless BLDC firmware.
 
 ---
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG" alt="Scanner Assembly" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png" alt="" width="100%"/>
       <br />
-      <sub><b>X-Y Electromechanical Scanner Assembly (CD-ROM Stage & TCS230)</b></sub>
+      <sub><b>Integrated Dual-Inverter 12-MOSFET BLDC Controller PCB</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Controller_Board.JPG" alt="Controller Board" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/rig_motor_mounted.JPG" alt="" width="100%"/>
       <br />
-      <sub><b>PIC18F452 Controller PCB & USB-to-TTL Interface</b></sub>
+      <sub><b>350W BLDC Hub Motor Mounted on Machined PTFE Test Rig</b></sub>
     </td>
   </tr>
 </table>
+
+---
  
 * **[Industrial Voltage Monitoring & GPS Telemetry System (dsPIC30F, SIM808 & C#)](https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry)** — Custom **dsPIC30F4011** board featuring 4-channel transformer-isolated analog inputs, a bare-metal **Ethernet/UDP/DHCP** stack (**ENC424J600**), **SIM808** GNSS/GSM telemetry, and a **C# WinForms** real-time waveform visualizer.
 
@@ -77,21 +79,21 @@
 
 ---
 
-* **[Two-Wheeled Self-Balancing BLDC Hub Motor Platform (dsPIC30F4011)](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F)** —  R&D electric mobility platform spanning a distributed 3-board prototype (ADXL203 accelerometer, dual-UART 0xDA protocol) on a machined PTFE testbed and a consolidated 12-MOSFET dual-inverter PCB (IRFP3710, TLP-250 gate isolation, ACS712-30A current sensing), running bare-metal 10 kHz MCPWM and Hall-sensored/sensorless BLDC firmware.
+* **[X-Y Electromechanical Optical Image Scanner](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner)** — Electromechanical X-Y Stage **(CD-ROM Linear Actuators)** - Embedded Controller & Bare-Metal Firmware **(PIC18F452 / mikroC)** - Desktop Image Reconstruction Suite **(Java)**
 
 ---
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png" alt="" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG" alt="Scanner Assembly" width="100%"/>
       <br />
-      <sub><b>Integrated Dual-Inverter 12-MOSFET BLDC Controller PCB</b></sub>
+      <sub><b>X-Y Electromechanical Scanner Assembly (CD-ROM Stage & TCS230)</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/rig_motor_mounted.JPG" alt="" width="100%"/>
+      <img src="https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Controller_Board.JPG" alt="Controller Board" width="100%"/>
       <br />
-      <sub><b>350W BLDC Hub Motor Mounted on Machined PTFE Test Rig</b></sub>
+      <sub><b>PIC18F452 Controller PCB & USB-to-TTL Interface</b></sub>
     </td>
   </tr>
 </table>
