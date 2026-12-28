@@ -16,7 +16,7 @@
 
 ### 📌 Featured Project
 
-* **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller)** — Custom **STM32H743** carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
+* **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller)** — Custom *STM32H743* carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
 
 ---
 
@@ -57,27 +57,6 @@
 </table>
 
 ---
- 
-* **[Wireless Dual Coreless Motor Controller & Telemetry System](https://github.com/behzadasadiispahani/embedded-ble-motor-telemetry)** —  
-
-https://github.com/user-attachments/assets/ca1b1c11-036f-485f-8adf-d2834f0cb1cf
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/embedded-ble-motor-telemetry/blob/main/Hardware/Schematic.png" alt="" width="100%"/>
-      <br />
-      <sub><b> Circuit Schematic (PIC16F1829 & Power Stage)</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github.com/behzadasadiispahani/embedded-ble-motor-telemetry/blob/main/Hardware/Top.png" alt="" width="100%"/>
-      <br />
-      <sub><b>Custom 2-Layer PCB Layout (Top View)</b></sub>
-    </td>
-  </tr>
-</table>
-
----
 
 * **[Industrial Voltage Monitoring & GPS Telemetry System (dsPIC30F, SIM808 & C#)](https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry)** — Custom **dsPIC30F4011** board featuring 4-channel transformer-isolated analog inputs, a bare-metal **Ethernet/UDP/DHCP** stack (**ENC424J600**), **SIM808** GNSS/GSM telemetry, and a **C# WinForms** real-time waveform visualizer.
 
@@ -94,6 +73,27 @@ https://github.com/user-attachments/assets/ca1b1c11-036f-485f-8adf-d2834f0cb1cf
       <img src="https://github.com/behzadasadiispahani/Industrial-Voltage-Monitoring-GPS-Telemetry/blob/main/Software/UI.jpg" alt="C# Telemetry & Waveform UI" width="100%"/>
       <br />
       <sub><b>C# WinForms UDP Telemetry & Waveform Visualizer</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+ 
+* **[Wireless Dual Coreless Motor Controller & Telemetry System](https://github.com/behzadasadiispahani/embedded-ble-motor-telemetry)** — Custom compact 2-layer PCB (`V0310HC`) and bare-metal **PIC16F1829** firmware driving dual high-speed coreless DC motors via **10 kHz ECCP PWM**, paired with FVR-referenced ADC current/voltage telemetry, WDT fail-safe, and a **Java Android** IMU flight-control app over a custom binary Bluetooth protocol.
+
+https://github.com/user-attachments/assets/ca1b1c11-036f-485f-8adf-d2834f0cb1cf
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/embedded-ble-motor-telemetry/blob/main/Hardware/Schematic.png" alt="" width="100%"/>
+      <br />
+      <sub><b> Circuit Schematic (PIC16F1829 & Power Stage)</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/behzadasadiispahani/embedded-ble-motor-telemetry/blob/main/Hardware/Top.png" alt="" width="100%"/>
+      <br />
+      <sub><b>Custom 2-Layer PCB Layout (Top View)</b></sub>
     </td>
   </tr>
 </table>
