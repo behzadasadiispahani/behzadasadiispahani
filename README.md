@@ -1,7 +1,6 @@
 ### Hi there, I'm Behzad Asadi Isfahani 👋
-Senior Embedded Systems Engineer with 15+ years of combined experience across software development, electronics hardware design, and embedded firmware. Specializing in Hardware/PCB Design, Bare-Metal & RTOS Firmware, and High-Reliability Systems across industrial automation, power electronics, and aerospace (CubeSat/Micro-satellite) applications. Focused on taking hardware products from schematic capture and multi-layer PCB layout to deterministic firmware and companion diagnostic software.
 
-**Embedded Systems Engineer** specializing in **Hardware/PCB Design**, **Bare-Metal & RTOS Firmware**, and **Industrial Control Systems**. Focused on taking hardware products from schematic capture and multi-layer PCB layout to deterministic firmware and companion diagnostic software.
+**Senior Embedded Systems Engineer** with **15+ years of combined experience** across software development, electronics hardware design, and embedded firmware. Specializing in **Hardware/PCB Design**, **Bare-Metal & RTOS Firmware**, and **High-Reliability Systems** across industrial automation, power electronics, and aerospace (CubeSat/Micro-satellite) applications. Focused on taking hardware products from schematic capture and multi-layer PCB layout to deterministic firmware and companion diagnostic software.
 
 ---
 
@@ -119,7 +118,7 @@ https://github.com/user-attachments/assets/ca1b1c11-036f-485f-8adf-d2834f0cb1cf
 
 ---
 
-• Aerospace / CubeSat & Micro-Satellite Subsystems (High-Reliability Hardware & Firmware) (Proprietary / NDA) — Contributed to the architecture, fault-tolerant hardware design, and deterministic embedded firmware for CubeSat and nano-satellite subsystems. Focused on power management, EMI/EMC resilience, and mission-critical reliability. (Source code and schematics are withheld under corporate NDA; publicly released hardware visuals and project details are available on my LinkedIn Profile).
+- **Aerospace / CubeSat & Micro-Satellite Subsystems (High-Reliability Hardware & Firmware)** *(Proprietary / NDA)* — Contributed to the architecture, fault-tolerant hardware design, and deterministic embedded firmware for CubeSat and nano-satellite subsystems. Focused on power management, EMI/EMC resilience, and mission-critical reliability. *(Source code and schematics are withheld under corporate NDA; publicly released hardware visuals and project details are available on my [Behzad Asadi Isfahani](https://www.linkedin.com/in/behzadisfahani) ).*
 
 ---
 
