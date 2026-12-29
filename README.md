@@ -25,6 +25,15 @@
 
 ---
 
+- **[Distributed CAN Bus Industrial Control & Engine Test Panel (STM32F103, STM32H743 & C# WPF)](https://github.com)** *(In Progress ~60%)* — Two-tier heterogeneous **CAN Bus** automation and engine-telemetry architecture integrating **30 uniform `STM32F103` nodes** (1 Master + 29 Slaves with pull-up/down hardware strapping, dynamic plug-and-play CAN addressing, internal Flash routing tables, and Local/Remote relay safety interlocks) alongside a high-speed **`STM32H743` engine acquisition node** (`CAN`, `RS232/422/485`, `ADC/PWM`) and a **C# WPF** commissioning and telemetry logging suite.
+
+| 31-Node Heterogeneous CAN Architecture | Tested `STM32F103` Node Stack | Control Panel Chassis (In Progress) |
+| :---: | :---: | :---: |
+| <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/architecture/can-network-architecture.png" width="320" alt="31-Node CAN Bus Architecture"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/stm32f103-node-stack.JPG" width="155" alt="Stacked STM32F103 CAN Nodes"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/control-panel-enclosure.JPG" width="260" alt="Control Panel Enclosure"> |
+| *Two-tier CAN bus, dynamic addressing & safety gating* | *5 verified `STM32F103` boards on CAN bus + RS232* | *Panel front chassis with 7-seg & throttle cutouts* |
+
+---
+
 * **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller)** — Custom *STM32H743* carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
 
 ---
