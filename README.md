@@ -16,6 +16,15 @@
 
 ### 📌 Featured Project
 
+- **[End-to-End Cellular IoT Automation Controller (STM32F407, .NET WCF & Android)](https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller)** — Custom 10-channel industrial automation & telemetry controller built on **STM32F407ZGT6** featuring 2500 Vrms opto-isolated inputs, 10 power relays, 24V line voltage monitoring, **SIM808** GSM/GPRS/GPS, and dual **AT45DB321** SPI DataFlash (`64-Mbit`). Runs **FreeRTOS** firmware with a partitioned flash FIFO packet queue and self-cleaning UART ring-buffer parser, paired with a **.NET WCF / SQL Server** store-and-forward broker and a **Java Android** client with field-level state synchronization.
+
+| Assembled Hardware Prototype | End-to-End System Architecture | Android Automation Client |
+| :---: | :---: | :---: |
+| <img src="docs/hardware/AssembledTop.JPG" width="280" alt="Assembled Cellular IoT Controller"> | <img src="docs/architecture/system-architecture.png" width="310" alt="End-to-End System Architecture"> | <img src="docs/android-ui/ProgramsActivated.png" width="135" alt="Android Automation UI"> |
+| *Assembled STM32F407 Controller (Industrial Enclosure)* | *Cellular Store-and-Forward & Offline Local Architecture* | *Mobile Output Scheduler & Telemetry UI* |
+
+---
+
 * **[Dual-Channel Servo Controller & Telemetry Logger](https://github.com/behzadasadiispahani/stm32h-dual-channel-servo-controller)** — Custom *STM32H743* carrier board featuring programmable power rails (`LM5116` + digital potentiometer), precision shunt current monitoring (`INA240`), and a **C# WPF** desktop suite (*Servo Adjuster*) for automated endurance testing and telemetry logging.
 
 ---
