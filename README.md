@@ -6,7 +6,7 @@
 
 ### 🛠️ Core Engineering Competencies
 
-* **Microcontrollers & DSPs:** STMicroelectronics (`STM32H7`, `STM32F4/F1`), Texas Instruments (`TMS320`), Microchip (`PIC`)
+* **Microcontrollers & Digital Signal Controllers (DSCs):** STMicroelectronics (`STM32H7`, `STM32F4/F1`), Texas Instruments (`TMS320`), Microchip (`PIC`/`dsPIC`)
 * **Firmware & Toolchains:** Embedded C, STM32CubeMX / HAL / LL / FreeRTOS, Keil MDK, IAR Embedded Workbench, TI Code Composer Studio (CCS), MPLAB X
 * **Hardware & PCB Design:** Altium Designer, Multi-rail Power Management (Buck/Boost, Isolated DC-DC), High-Side Current Sensing, ADC Interfacing & Sensor Integration, EMI/EMC Filtering
 * **Industrial Interfaces & Protocols:** RS232, RS485/RS422, CAN, SPI, I2C, UART (DMA-driven telemetry), Ethernet (UDP/IP, DHCP, ARP)
