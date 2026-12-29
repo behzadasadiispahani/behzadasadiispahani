@@ -20,7 +20,7 @@
 
 | Assembled Hardware Prototype | End-to-End System Architecture | Android Automation Client |
 | :---: | :---: | :---: |
-| <img src="[docs/hardware/AssembledTop.JPG](https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/hardware/AssembledTop.JPG)" width="280" alt="Assembled Cellular IoT Controller"> | <img src="dhttps://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/architecture/system-architecture.png" width="310" alt="End-to-End System Architecture"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/android-ui/ProgramsActivated.png" width="135" alt="Android Automation UI"> |
+| <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/hardware/AssembledTop.JPG" width="280" alt="Assembled Cellular IoT Controller"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/architecture/system-architecture.png" width="310" alt="End-to-End System Architecture"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/android-ui/ProgramsActivated.png" width="135" alt="Android Automation UI"> |
 | *Assembled STM32F407 Controller (Industrial Enclosure)* | *Cellular Store-and-Forward & Offline Local Architecture* | *Mobile Output Scheduler & Telemetry UI* |
 
 ---
