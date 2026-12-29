@@ -25,7 +25,7 @@
 
 ---
 
-- **[Distributed CAN Bus Industrial Control & Engine Test Panel (STM32F103, STM32H743 & C# WPF)](https://github.com)** *(In Progress ~60%)* — Two-tier heterogeneous **CAN Bus** automation and engine-telemetry architecture integrating **30 uniform `STM32F103` nodes** (1 Master + 29 Slaves with pull-up/down hardware strapping, dynamic plug-and-play CAN addressing, internal Flash routing tables, and Local/Remote relay safety interlocks) alongside a high-speed **`STM32H743` engine acquisition node** (`CAN`, `RS232/422/485`, `ADC/PWM`) and a **C# WPF** commissioning and telemetry logging suite.
+- **[Distributed CAN Bus Industrial Control & Engine Test Panel (STM32F103, STM32H743 & C# WPF)](https://github.com/behzadasadiispahani/distributed-can-bus-control-panel)** *(In Progress ~60%)* — Two-tier heterogeneous **CAN Bus** automation and engine-telemetry architecture integrating **30 uniform `STM32F103` nodes** (1 Master + 29 Slaves with pull-up/down hardware strapping, dynamic plug-and-play CAN addressing, internal Flash routing tables, and Local/Remote relay safety interlocks) alongside a high-speed **`STM32H743` engine acquisition node** (`CAN`, `RS232/422/485`, `ADC/PWM`) and a **C# WPF** commissioning and telemetry logging suite.
 
 | 31-Node Heterogeneous CAN Architecture | Tested `STM32F103` Node Stack | Control Panel Chassis (In Progress) |
 | :---: | :---: | :---: |
