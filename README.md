@@ -16,21 +16,21 @@
 
 ### 📌 Featured Project
 
-- **[End-to-End Cellular IoT Automation Controller (STM32F407, .NET WCF & Android)](https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller)** — Custom 10-channel industrial automation & telemetry controller built on **STM32F407ZGT6** featuring 2500 Vrms opto-isolated inputs, 10 power relays, 24V line voltage monitoring, **SIM808** GSM/GPRS/GPS, and dual **AT45DB321** SPI DataFlash (`64-Mbit`). Runs **FreeRTOS** firmware with a partitioned flash FIFO packet queue and self-cleaning UART ring-buffer parser, paired with a **.NET WCF / SQL Server** store-and-forward broker and a **Java Android** client with field-level state synchronization.
-
-| Assembled Hardware Prototype | End-to-End System Architecture | Android Automation Client |
-| :---: | :---: | :---: |
-| <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/hardware/AssembledTop.JPG" width="280" alt="Assembled Cellular IoT Controller"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/architecture/system-architecture.png" width="310" alt="End-to-End System Architecture"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/android-ui/ProgramsActivated.png" width="135" alt="Android Automation UI"> |
-| *Assembled STM32F407 Controller (Industrial Enclosure)* | *Cellular Store-and-Forward & Offline Local Architecture* | *Mobile Output Scheduler & Telemetry UI* |
-
----
-
 - **[Distributed CAN Bus Industrial Control & Engine Test Panel (STM32F103, STM32H743 & C# WPF)](https://github.com/behzadasadiispahani/distributed-can-bus-control-panel)** *(In Progress ~60%)* — Two-tier heterogeneous **CAN Bus** automation and engine-telemetry architecture integrating **30 uniform `STM32F103` nodes** (1 Master + 29 Slaves with pull-up/down hardware strapping, dynamic plug-and-play CAN addressing, internal Flash routing tables, and Local/Remote relay safety interlocks) alongside a high-speed **`STM32H743` engine acquisition node** (`CAN`, `RS232/422/485`, `ADC/PWM`) and a **C# WPF** commissioning and telemetry logging suite.
 
 | 31-Node Heterogeneous CAN Architecture | Tested `STM32F103` Node Stack | Control Panel Chassis (In Progress) |
 | :---: | :---: | :---: |
 | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/architecture/can-network-architecture.png" width="320" alt="31-Node CAN Bus Architecture"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/stm32f103-node-stack.JPG" width="155" alt="Stacked STM32F103 CAN Nodes"> | <img src="https://github.com/behzadasadiispahani/distributed-can-bus-control-panel/blob/main/docs/hardware/control-panel-enclosure.JPG" width="260" alt="Control Panel Enclosure"> |
 | *Two-tier CAN bus, dynamic addressing & safety gating* | *5 verified `STM32F103` boards on CAN bus + RS232* | *Panel front chassis with 7-seg & throttle cutouts* |
+
+---
+
+- **[End-to-End Cellular IoT Automation Controller (STM32F407, .NET WCF & Android)](https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller)** — Custom 10-channel industrial automation & telemetry controller built on **STM32F407ZGT6** featuring 2500 Vrms opto-isolated inputs, 10 power relays, 24V line voltage monitoring, **SIM808** GSM/GPRS/GPS, and dual **AT45DB321** SPI DataFlash (`64-Mbit`). Runs **FreeRTOS** firmware with a partitioned flash FIFO packet queue and self-cleaning UART ring-buffer parser, paired with a **.NET WCF / SQL Server** store-and-forward broker and a **Java Android** client with field-level state synchronization.
+
+| Assembled Hardware Prototype | End-to-End System Architecture | Android Automation Client |
+| :---: | :---: | :---: |
+| <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/hardware/AssembledTop.JPG" width="280" alt="Assembled Cellular IoT Controller"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/architecture/system-architecture.png" width="310" alt="End-to-End System Architecture"> | <img src="https://github.com/behzadasadiispahani/end-to-end-cellular-iot-controller/blob/main/docs/android-ui/ProgramsActivated.png" width="135" alt="Android Automation UI"> |
+| *Assembled STM32F407 Controller (Industrial Enclosure)* | *Cellular Store-and-Forward & Offline Local Architecture* | *Mobile Output Scheduler & Telemetry UI* |
 
 ---
 
