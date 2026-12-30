@@ -14,7 +14,7 @@
 
 ---
 
-### 📌 Featured Project
+### 📌 Featured Projects
 
 
 - **Aerospace / CubeSat & Micro-Satellite Subsystems (High-Reliability Hardware & Firmware)** *(Proprietary / NDA)* — Contributed to the architecture, fault-tolerant hardware design, and deterministic embedded firmware for CubeSat and nano-satellite subsystems. Focused on power management, EMI/EMC resilience, and mission-critical reliability. *(Source code and schematics are withheld under corporate NDA; publicly released hardware visuals and project details are available on [my LinkedIn Profile](https://www.linkedin.com/in/behzadisfahani) ).*
